@@ -9,6 +9,34 @@ This project analyzes an e-commerce business database using MySQL. The objective
 - SQL
 
 ## Database Structure
+## Database Schema
+
+The project uses a relational database with five interconnected tables.
+
+### Tables and Relationships
+
+- **Customers:** Stores customer information.
+- **Products:** Stores product details, categories, prices and stock.
+- **Orders:** Stores customer order information and order status.
+- **Order_Items:** Stores products and quantities associated with orders.
+- **Payments:** Stores payment amounts and payment statuses.
+
+### Database Relationships
+
+- One customer can place multiple orders.
+- One order can contain multiple order items.
+- One product can appear in multiple order items.
+- Each payment is associated with an order.
+
+### SQL Workflow
+
+1. Created the database and relational tables.
+2. Inserted sample e-commerce data.
+3. Performed data exploration and analysis.
+4. Used joins, subqueries, CTEs and window functions.
+5. Created views and stored procedures.
+6. Analyzed sales, customers, products and payments.
+7. Generated business insights using SQL.
 The project contains five relational tables:
 
 1. Customers
